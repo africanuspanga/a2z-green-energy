@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#g)"/>
+  <!-- Lightning bolt for energy -->
+  <path d="M35 8L18 34h10l-4 22 18-28H30l5-20z" fill="#fbbf24" stroke="#f59e0b" stroke-width="0.5" stroke-linejoin="round"/>
+  <!-- Small leaf accent -->
+  <path d="M44 12c0 0-6 2-8 8 2-1 4-1 6 0-2 3-5 5-8 5 0 0 2-10 10-13z" fill="#dcfce7" opacity="0.6"/>
+</svg>
